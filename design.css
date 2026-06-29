@@ -1,0 +1,80 @@
+/* Kumuha tayo ng eleganteng font mula sa Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* Reset para malinis ang simula */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Background ng buong website */
+body {
+    background-color: #fcf8f5; /* Soft Cream / Warm White */
+    color: #4a4a4a;
+    padding: 10px;
+}
+
+/* Ang Floating Navbar (Pill style) */
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center; 
+    padding: 12px;
+    margin: 30px auto; 
+    max-width: 480px; 
+    border-radius: 30px; /* Rounded corners para cute */
+    box-shadow: 0 4px 20px rgba(163, 145, 131, 0.12); /* Soft aesthetic shadow */
+}
+
+/* Ang mga links sa loob ng navbar */
+.navbar a {
+    color: #8c857b; /* Soft Taupe/Gray-Brown */
+    text-decoration: none;
+    padding: 8px 18px;
+    margin: 0 5px;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 20px; 
+    transition: transform 0.2s ease, background-color 0.3s ease, color 0.3s ease; /* Smooth effects */
+}
+
+/* Pag tinapatan ng mouse ang link (Hover Effect - Umangat nang konti para sosyal!) */
+.navbar a:hover {
+    color: #6e4f3a;
+    background-color: #f5eae1; /* Light pastel peach background */
+    transform: translateY(-2px); /* Umaangat nang bahagya kapag tinatapatan */
+}
+
+/* Design ng link kapag ito ang aktibong page mo */
+.navbar a.active {
+    color: #ffffff;
+    background-color: #cca789; /* Muted Rose Gold / Pastel Terracotta */
+}
+
+/* Ang Kahon ng Nilalaman (Content Card) */
+.content {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 40px 30px;
+    background-color: #ffffff; 
+    border-radius: 24px; /* Cute rounded edges */
+    box-shadow: 0 10px 30px rgba(163, 145, 131, 0.06); /* Malinis at pormal na anino */
+}
+
+/* Ang mga Headers sa bawat pahina */
+.content h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #403227; /* Dark Espresso Brown para pormal */
+    font-weight: 700;
+}
+
+/* Ang mga talata o paragraph text */
+.content p {
+    font-size: 16px;
+    color: #7a6f66;
+    line-height: 1.7; /* May magandang space sa pagitan ng mga linya */
+}
